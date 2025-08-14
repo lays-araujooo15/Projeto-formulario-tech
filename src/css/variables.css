@@ -1,0 +1,10 @@
+:root {
+    --bg-color: #070512; 
+    --bg-color-secondary: #0A0C2A; 
+    --color-primary: #00FFFF;
+    --color-secondary: #06827d;
+    --gradient-start: #73d0d0; 
+    --gradient-end: #311a5f; 
+    --gradient-hover-start: #00FFFF; 
+    --gradient-hover-end: #5f10f0; 
+}
